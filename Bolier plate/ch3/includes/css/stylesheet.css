@@ -25,3 +25,19 @@ li{
   justify-content: space-between;
   width: 50%;
 }
+
+Ul.c6 {
+    Width: 250px;
+    list-style-image:url('marker.png');
+  list-style-position: inside;
+  list-style-type: square;
+}
+
+Ul.c7 {
+    Width: 250px;
+    list-style-image:url('marker.png');
+  list-style-position: inside;
+  list-style-type: circle;
+}
+
+

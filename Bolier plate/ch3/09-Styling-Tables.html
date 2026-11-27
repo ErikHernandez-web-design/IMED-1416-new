@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <title>09-Styling Tables</title>
+    <link rel="stylesheet" type="text/css" href="./includes/css/stylesheet.css">
+    <script src="./includes/javascript/javascript.js"></script>
+
+<style type="text/css">
+    /*Rule 1*/
+    table, td, th {border-spacing: 0px;}
+    /*Rule 2*/
+    th {background-color: #0066cc; color: white;}
+    /*Rule 3*/
+    table {width:100%;}
+    /*Rule 4*/
+    tr.head th:first-child {
+        -webkit-border-topleft-radius: 5px;
+        -moz-border-radius-topleft: 5px;
+        border-top-left-radius: 5px;
+    }
+    /*Rule 5*/
+    tr.head th:last-child {
+        -webkit-border-topright-radius: 5px;
+        -moz-border-radius-topright: 5px;
+        border-top-right-radius: 5px;
+    }
+    /*Rule 6*/
+    tr.even {background-color: #e0e9f0;}
+    /*Rule 7*/
+    td {
+        border-top: 1px solid#f1f8fe;
+        border-bottom: 1px solid #cbd2d8;
+        border-right: 1px solid #cbd2d8;
+    }
+    /*Rule 8*/
+    th {height:30px;}
+    /*Rule 9*/
+    .c1 {text-align:right;}
+</style>
+
+</head>
+
+<body>
+<header></header>
+<nav> <!-- Navigation Section -->
+<ul>
+    <li><a href="./">Chapter 03 Homepage </a></li>
+</ul>
+</nav>
+
+<section> <!-- main body portion od site -->
+
+<table>
+    <tr class="head">
+        <th>Firstname</th>
+        <th>Lastname</th>
+        <th>Salary</th>
+    </tr>
+    <tr>
+        <td>Peter</td>
+        <td>Griffin</td>
+        <td class="c1">$100</td>
+    </tr>
+    <tr class="even">
+        <td>Lois</td>
+        <td>Griffin</td>
+        <td class="c1">$150</td>
+    </tr>
+    <tr>
+        <td>Joe</td>
+        <td>Swanson</td>
+        <td class="c1">$300</td>
+    </tr>
+    <tr class="even">
+        <td>Cleveland</td>
+        <td>Brown</td>
+        <td class="c1">$250</td>
+    </tr>
+</table>    
+
+</section>
+
+
+
+<footer>
+	<nav> <!-- THis is the stie map -->
+		<ul>
+    <li><a href="./">Chapter 03 Homepage</a></li>
+    
+		</ul>
+	</nav>
+</footer>
+</html>
