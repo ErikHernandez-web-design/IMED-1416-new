@@ -41,3 +41,25 @@ Ul.c7 {
 }
 
 
+dl {
+    margin: 0;
+    padding: 24px 000;
+}
+
+dt {
+    font: bold 20px/30px Helvetica,
+            Arial, sans-serif;
+    color: white;
+    background: #0066cc;
+    padding: 2px 0 0 12px;
+    position: sticky;
+    top: -1px;
+}
+
+dd {
+    font: bold 20px/45px Helvetica,
+            Arial, snas-serif;
+    margin: 0;
+    padding: 0 0 0 15px;
+    border-top: 1px solid lightgray
+}
