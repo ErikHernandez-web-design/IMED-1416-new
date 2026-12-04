@@ -1,0 +1,43 @@
+<!DOCTYPE>
+<html>
+<head>
+    <script>
+        var title="JavaScript with HTML Form";
+
+function showData() {
+    oPopWin=window.open(",'Window1','toolbar=no,status=no,width=300,height=100,")
+    message = "<l><ui><b>Name: </b>" + document.contactform.name.value; 
+    message += "<li><b>E-mail: </b>" + document.contactform.email.value;
+    message += "<li><b>Cell No.: </b>" + document.contacform.moblie.value+ "</ul>";
+    oPopWin.document.write(message);      
+}
+
+    </script>
+    
+<script> document.write("<title>"+title+"</title>");</script>
+
+
+<script src="./script.js"></script>
+</head>
+<body>
+    <h1 style="text-align:center;"> <script> document.write(title);</script> Page </h1>
+    
+<form name="contactform">
+    <fieldset>
+        <legend>Contact Information</legend>
+        <label>Name:<br>
+        <input type="text" name="name"></label><br>
+        <label>Email:<br>
+        <input type="text" name="email"></label><br>
+        <label>Cell No.:<br>
+        <input type="text" name="moblie"></label>
+    </fieldset>
+    <p><input type="BUTTON" value="Show Data" onClick="showData();"></p>
+</form> 
+    
+<script>
+
+   
+</script>
+</body>
+</html>

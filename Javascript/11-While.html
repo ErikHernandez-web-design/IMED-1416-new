@@ -1,0 +1,41 @@
+<!DOCTYPE>
+<html>
+<head>
+    <script>
+        var title="While";
+    </script>
+    
+<script> document.write("<title>"+title+"</title>");</script>
+
+
+<script src="./script.js"></script>
+</head>
+<body>
+    <h1 style="text-align:center;"> <script> document.write(title);</script> Page </h1>
+    
+<button onclick="wLoop()">Click Me</button>
+<p id="p1"></p> 
+
+
+<script>
+
+function wLoop()
+{
+    var a="",i=1,c=true;
+    while(c==true)
+{
+    a=a + "This is loop number "+ i + "<br>";
+    i++;
+    if(i==10){
+        c=false;
+    }
+}    
+document.getElementById("p1").innerHTML=a;
+}
+
+
+
+   
+</script>
+</body>
+</html>

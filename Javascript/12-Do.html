@@ -1,0 +1,41 @@
+<!DOCTYPE>
+<html>
+<head>
+    <script>
+        var title="Do";
+    </script>
+    
+<script> document.write("<title>"+title+"</title>");</script>
+
+
+<script src="./script.js"></script>
+</head>
+<body>
+    <h1 style="text-align:center;"> <script> document.write(title);</script> Page </h1>
+    
+<button onclick="dwLoop()">Click Me</button>
+<p id="p1"></p>  
+
+
+<script>
+
+function dwLoop()
+{
+    var a="",i=1,c=false
+    do
+{
+    a=a + "This is loop number " + i + "<br>";
+    i++;
+    if(i==10){
+        c=false;
+    }
+}
+while(c==true)
+document.getElementById("p1").innerHTML=a;
+}
+
+
+   
+</script>
+</body>
+</html>
