@@ -1,0 +1,45 @@
+<!DOCTYPE>
+<html>
+<head>
+    <script>
+        var title="IfElse";
+    </script>
+    
+<script> document.write("<title>"+title+"</title>");</script>
+
+
+<script src="./script.js"></script>
+</head>
+<body>
+    <h1 style="text-align:center;"> <script> document.write(title);</script> Page </h1>
+    
+<h3>Check Stock Level</h3>
+<button onclick="StockLevel()">Click Me </button>
+<p id="stockStatus"></p>
+  
+<script>
+    function StockLevel()
+    {
+        var stock=5;
+        var reorder=10;
+        if (stock<reorder){
+            Alert="Low";
+    }
+    else if (stock < 100)
+    {
+            Alert="Good";
+    }
+    else
+    {
+            Alert="High"
+    }
+        document.getElementById("stockStatus").innerHTML=Alert;
+}
+
+
+
+
+   
+</script>
+</body>
+</html>

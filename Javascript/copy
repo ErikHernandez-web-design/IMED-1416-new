@@ -1,0 +1,24 @@
+<!DOCTYPE>
+<html>
+<head>
+    <script>
+        var title="";
+    </script>
+    
+<script> document.write("<title>"+title+"</title>");</script>
+
+
+<script src="./script.js"></script>
+</head>
+<body>
+    <h1 style="text-align:center;"> <script> document.write(title);</script> Page </h1>
+    
+  
+
+
+<script>
+
+   
+</script>
+</body>
+</html>

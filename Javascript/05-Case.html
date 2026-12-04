@@ -1,0 +1,48 @@
+<!DOCTYPE>
+<html>
+<head>
+    <script>
+        var title="Case";
+    </script>
+    
+<script> document.write("<title>"+title+"</title>");</script>
+
+
+<script src="./script.js"></script>
+</head>
+<body>
+    <h1 style="text-align:center;"> <script> document.write(title);</script> Page </h1>
+    
+<h3>Price Checker</h3>
+<button onclick="checkPrice()">Click Me</buton>
+<p id="Price"></p>
+
+
+<script>
+
+function checkPrice(){
+    var sjacketColor = "Black";
+    var result;
+
+    switch (sjacketColor) {
+        case "Black":
+            result= "Price $300";
+            break;
+        case "Brown":
+            result= "Price $200";
+            break;
+        case "Green":
+            result ="Price $100";
+            break;
+            default:
+            result= "No color selected"
+    }
+    document.getElementById("Price").innerHTML=sjacketColor+"Jacket:"+result;
+}   
+
+
+
+
+</script>
+</body>
+</html>
